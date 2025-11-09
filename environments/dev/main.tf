@@ -6,7 +6,7 @@ locals {
   }
 }
 
-
+# this module for RG
 module "rg" {
   source      = "../../modules/azurerm_resource_group"
   rg_name     = "rg-dev-todoapp-01"
